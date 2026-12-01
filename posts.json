@@ -1,5 +1,13 @@
 [
  {
+  "id": "268173",
+  "datum": "2026-12-01T13:11",
+  "titel": "Natuurherstel: lokaal zaad werkt, maar een mengsel bloeit langer",
+  "rubriek": "Natuur",
+  "url": "https://scientias.nl/natuurherstel-met-lokaal-zaad-werkt-maar-een-mengsel-bloeit-langer-door/",
+  "beeld": "img/268173.jpg"
+ },
+ {
   "id": "268151",
   "datum": "2026-12-01T11:32",
   "titel": "We hebben steeds minder seks: wat is er aan de hand?",
@@ -8,12 +16,36 @@
   "beeld": "img/268151.jpg"
  },
  {
+  "id": "268144",
+  "datum": "2026-12-01T10:53",
+  "titel": "Liever alleen: hommels leven in hun eentje drie keer zo lang",
+  "rubriek": "Biologie",
+  "url": "https://scientias.nl/liever-alleen-hommels-leven-in-hun-eentje-drie-keer-zo-lang/",
+  "beeld": "img/268144.jpg"
+ },
+ {
   "id": "268129",
   "datum": "2026-11-30T14:30",
   "titel": "Vroeg in de puberteit? Dat vergroot mogelijk de kans op een depressie",
   "rubriek": "De mens",
   "url": "https://scientias.nl/vroeg-in-de-puberteit-dat-vergroot-mogelijk-de-kans-op-een-depressie/",
   "beeld": "img/268129.jpg"
+ },
+ {
+  "id": "week",
+  "datum": "2026-11-29T19:30",
+  "titel": "De week in de wetenschap",
+  "rubriek": "Weekoverzicht",
+  "url": "https://scientias.nl/",
+  "beeld": "img/week.jpg"
+ },
+ {
+  "id": "268111",
+  "datum": "2026-11-29T19:11",
+  "titel": "Libellen op trek eten onderweg hun eigen reisgenoten",
+  "rubriek": "Biologie",
+  "url": "https://scientias.nl/wat-eten-libellen-als-ze-op-trek-zijn-vaak-hun-eigen-reisgenoten/",
+  "beeld": "img/268111.jpg"
  },
  {
   "id": "268114",
