@@ -1,5 +1,13 @@
 [
  {
+  "id": "268315",
+  "datum": "2026-12-06T13:11",
+  "titel": "Een vierkant vinden we mooier dan de gulden snede",
+  "rubriek": "Psychologie",
+  "url": "https://scientias.nl/gulden-snede-niet-mooier-dan-andere-verhoudingen/",
+  "beeld": "img/268315.jpg"
+ },
+ {
   "id": "268378",
   "datum": "2026-12-06T11:13",
   "titel": "Nieuwe vrienden maken is makkelijker dan je denkt",
@@ -470,13 +478,5 @@
   "rubriek": "Het heelal",
   "url": "https://scientias.nl/curiosity-15-jaar-lancering/",
   "beeld": "img/267946.jpg"
- },
- {
-  "id": "267896",
-  "datum": "2026-11-26T08:40",
-  "titel": "ADHD-medicatie tijdens zwangerschap: hoe veilig is dat voor het kind?",
-  "rubriek": "Gezondheid",
-  "url": "https://scientias.nl/adhd-medicatie-tijdens-zwangerschap-hoe-veilig-is-dat-voor-het-kind/",
-  "beeld": "img/267896.jpg"
  }
 ]
