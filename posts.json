@@ -1,5 +1,13 @@
 [
  {
+  "id": "268393",
+  "datum": "2026-12-06T09:11",
+  "titel": "Help met je telefoon mee zoeken naar botsende sterren",
+  "rubriek": "Het heelal",
+  "url": "https://scientias.nl/een-zwart-gat-ontdekken-vanaf-je-smartphone-zo-help-je-de-wetenschap/",
+  "beeld": "img/268393.jpg"
+ },
+ {
   "id": "268400",
   "datum": "2026-12-05T19:12",
   "titel": "MS-medicijn remt aanvallen, toch gaat een derde binnen tien jaar achteruit",
@@ -470,13 +478,5 @@
   "rubriek": "Biologie",
   "url": "https://scientias.nl/een-black-friday-truc-voor-zwarte-ratten-neppindakaas-lokt-ze-in-de-val/",
   "beeld": "img/267912.jpg"
- },
- {
-  "id": "267865",
-  "datum": "2026-11-25T20:00",
-  "titel": "Een schreeuwerige kop maakt zelfs echt nieuws minder geloofwaardig",
-  "rubriek": "Psychologie",
-  "url": "https://scientias.nl/clickbait-schaadt-het-vertrouwen-van-jonge-lezers-zelfs-als-het-nieuws-klopt/",
-  "beeld": "img/267865.jpg"
  }
 ]
