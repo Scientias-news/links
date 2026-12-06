@@ -1,5 +1,13 @@
 [
  {
+  "id": "268415",
+  "datum": "2026-12-06T15:10",
+  "titel": "Al 42.000 jaar geleden namen mensen wallaby's mee de zee over",
+  "rubriek": "Archeologie",
+  "url": "https://scientias.nl/wallabys-gingen-duizenden-jaren-geleden-al-overzee/",
+  "beeld": "img/268415.jpg"
+ },
+ {
   "id": "268315",
   "datum": "2026-12-06T13:11",
   "titel": "Een vierkant vinden we mooier dan de gulden snede",
@@ -470,13 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/doorbraak-in-hormoontherapie-tegen-borstkanker/",
   "beeld": "img/267950.jpg"
- },
- {
-  "id": "267946",
-  "datum": "2026-11-26T11:15",
-  "titel": "Vijftien jaar geleden vertrok Curiosity naar Mars: een rover die bleef verrassen",
-  "rubriek": "Het heelal",
-  "url": "https://scientias.nl/curiosity-15-jaar-lancering/",
-  "beeld": "img/267946.jpg"
  }
 ]
