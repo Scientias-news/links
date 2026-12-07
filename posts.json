@@ -1,5 +1,13 @@
 [
  {
+  "id": "268543",
+  "datum": "2026-12-07T19:10",
+  "titel": "Starship-test, ISS-vracht en Chinese raketten: ruimtevaartupdate van de afgelopen week",
+  "rubriek": "Ruimtevaart",
+  "url": "https://scientias.nl/van-texas-tot-tianwen-een-week-vol-ruimtevaartprimeurs-en-onderhuidse-spanningen/",
+  "beeld": "img/268543.jpg"
+ },
+ {
   "id": "268506",
   "datum": "2026-12-07T15:11",
   "titel": "Aardbeienblad, nu nog afval, beschermt mogelijk zenuwcellen tegen parkinson",
@@ -470,13 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/zijn-jonge-hersenen-gevoeliger-voor-de-effecten-van-ultrabewerkt-voedsel/",
   "beeld": "img/267970.jpg"
- },
- {
-  "id": "267985",
-  "datum": "2026-11-27T17:12",
-  "titel": "Volgens AI is het Sinterklaasjournaal enger en minder grappig geworden",
-  "rubriek": "AI",
-  "url": "https://scientias.nl/sinterklaasjournaal-enger-en-minder-grappig/",
-  "beeld": "img/267985.jpg"
  }
 ]
