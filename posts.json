@@ -1,5 +1,21 @@
 [
  {
+  "id": "268474",
+  "datum": "2026-12-07T12:20",
+  "titel": "Onzichtbaar vuur op de Maasvlakte: waarom je een waterstofbrand nauwelijks ziet",
+  "rubriek": "Natuurkunde",
+  "url": "https://scientias.nl/onzichtbaar-vuur-op-de-maasvlakte-waarom-je-een-waterstofbrand-nauwelijks-kunt-zien/",
+  "beeld": "img/268474.jpg"
+ },
+ {
+  "id": "268468",
+  "datum": "2026-12-07T11:32",
+  "titel": "Sinds de dino's ging het leven op aarde niet meer zo snel achteruit",
+  "rubriek": "Onze planeet",
+  "url": "https://scientias.nl/de-mens-richt-sneller-schade-aan-dan-vrijwel-elke-natuurramp-ooit/",
+  "beeld": "img/268468.jpg"
+ },
+ {
   "id": "268410",
   "datum": "2026-12-07T08:42",
   "titel": "Wie in Alaska zalm vervangt door snoek, krijgt mogelijk twee keer zoveel kwik binnen",
@@ -462,21 +478,5 @@
   "rubriek": "Dieren",
   "url": "https://scientias.nl/deze-zeevogels-bespioneren-schepen/",
   "beeld": "img/267990.jpg"
- },
- {
-  "id": "267783",
-  "datum": "2026-11-27T08:40",
-  "titel": "Vitamine D-tekort? Waarom je dat beter in de zomer dan in de winter kunt testen",
-  "rubriek": "De mens",
-  "url": "https://scientias.nl/vitamine-d-tekort-waarom-je-dat-beter-in-de-zomer-dan-in-de-winter-kunt-testen/",
-  "beeld": "img/267783.jpg"
- },
- {
-  "id": "267805",
-  "datum": "2026-11-26T20:31",
-  "titel": "Rivieren en meren verloren in twee jaar meer water dan in 35 jaar",
-  "rubriek": "Klimaat",
-  "url": "https://scientias.nl/wereldwijd-verloren-rivieren-en-meren-in-twee-jaar-meer-water-dan-in-35-jaar/",
-  "beeld": "img/267805.jpg"
  }
 ]
