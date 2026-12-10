@@ -1,5 +1,21 @@
 [
  {
+  "id": "268638",
+  "datum": "2026-12-10T13:11",
+  "titel": "De wortels van onze hondenrassen gaan terug tot de middeleeuwen",
+  "rubriek": "Dieren",
+  "url": "https://scientias.nl/dna-onderzoek-onthult-de-middeleeuwse-wortels-van-onze-hondenrassen/",
+  "beeld": "img/268638.jpg"
+ },
+ {
+  "id": "268600",
+  "datum": "2026-12-10T13:10",
+  "titel": "Zelfs kenners zien amper verschil tussen vrouwen- en mannenvoetbal",
+  "rubriek": "Psychologie",
+  "url": "https://scientias.nl/zelfs-kenners-kunnen-vrouwen-en-mannenvoetbal-nauwelijks-onderscheiden/",
+  "beeld": "img/268600.jpg"
+ },
+ {
   "id": "268678",
   "datum": "2026-12-10T12:11",
   "titel": "Tien uur zonder adem te halen: het geheim van de zeeschildpad zit deels in zijn hart",
@@ -462,21 +478,5 @@
   "rubriek": "Biologie",
   "url": "https://scientias.nl/liever-alleen-hommels-leven-in-hun-eentje-drie-keer-zo-lang/",
   "beeld": "img/268144.jpg"
- },
- {
-  "id": "268129",
-  "datum": "2026-11-30T14:30",
-  "titel": "Vroeg in de puberteit? Dat vergroot mogelijk de kans op een depressie",
-  "rubriek": "De mens",
-  "url": "https://scientias.nl/vroeg-in-de-puberteit-dat-vergroot-mogelijk-de-kans-op-een-depressie/",
-  "beeld": "img/268129.jpg"
- },
- {
-  "id": "week",
-  "datum": "2026-11-29T19:30",
-  "titel": "De week in de wetenschap",
-  "rubriek": "Weekoverzicht",
-  "url": "https://scientias.nl/",
-  "beeld": "img/week.jpg"
  }
 ]
