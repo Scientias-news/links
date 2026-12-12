@@ -1,5 +1,13 @@
 [
  {
+  "id": "268776",
+  "datum": "2026-12-12T09:10",
+  "titel": "Zonnebadende hagedissen helpen planten om hun zaden te verspreiden",
+  "rubriek": "Biologie",
+  "url": "https://scientias.nl/hoe-zonnebadende-hagedissen-planten-een-handje-helpen/",
+  "beeld": "img/268776.jpg"
+ },
+ {
   "id": "268716",
   "datum": "2026-12-11T19:10",
   "titel": "Oorbotje van 270 miljoen jaar toont mogelijk begin van het reptielenoor",
@@ -470,13 +478,5 @@
   "rubriek": "Biologie",
   "url": "https://scientias.nl/bacteriekolonie-keert-zichzelf-binnenstebuiten-om-aan-zuurstof-te-komen/",
   "beeld": "img/268212.jpg"
- },
- {
-  "id": "268210",
-  "datum": "2026-12-02T11:13",
-  "titel": "Hersenimplantaat laat vrouw met ALS 62 woorden per minuut ‘praten’",
-  "rubriek": "Tech",
-  "url": "https://scientias.nl/van-hersenactiviteit-naar-tekst-vrouw-met-als-praat-ruim-drie-keer-zo-snel-als-het-vorige-record/",
-  "beeld": "img/268210.jpg"
  }
 ]
