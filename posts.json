@@ -1,5 +1,13 @@
 [
  {
+  "id": "268746",
+  "datum": "2026-12-12T17:11",
+  "titel": "Fossiele kaak verraadt: Spinosaurussen beten elkaar in het gezicht",
+  "rubriek": "Dinosaurussen",
+  "url": "https://scientias.nl/fossiele-kaak-onthult-dat-spinosaurussen-elkaar-hevig-te-lijf-gingen/",
+  "beeld": "img/268746.jpg"
+ },
+ {
   "id": "268749",
   "datum": "2026-12-12T15:11",
   "titel": "Knokkelkoorts rukt snel op en komt steeds dichterbij",
@@ -470,13 +478,5 @@
   "rubriek": "Psychologie",
   "url": "https://scientias.nl/dopamine-blijkt-anders-te-werken-dan-we-dachten/",
   "beeld": "img/268299.jpg"
- },
- {
-  "id": "268335",
-  "datum": "2026-12-03T07:41",
-  "titel": "Gaia onthult 23 slapende zwarte gaten en duizenden exoplaneten",
-  "rubriek": "Het heelal",
-  "url": "https://scientias.nl/gaia-data-release-4/",
-  "beeld": "img/268335.jpg"
  }
 ]
