@@ -1,5 +1,13 @@
 [
  {
+  "id": "week",
+  "datum": "2026-12-13T19:30",
+  "titel": "De week in de wetenschap",
+  "rubriek": "Weekoverzicht",
+  "url": "https://scientias.nl/",
+  "beeld": "img/week.jpg"
+ },
+ {
   "id": "268759",
   "datum": "2026-12-13T17:11",
   "titel": "Teken in de buurt? Witvoetmuizen poetsen elkaar dan twee keer zo vaak",
@@ -470,13 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/ketamine-en-hersenstimulatie-bieden-samen-hoop-bij-hardnekkige-depressie/",
   "beeld": "img/268239.jpg"
- },
- {
-  "id": "268220",
-  "datum": "2026-12-03T17:11",
-  "titel": "Een koophuis maakt jonge Europeanen niet per se gelukkiger",
-  "rubriek": "Psychologie",
-  "url": "https://scientias.nl/een-eigen-huis-maakt-niet-per-se-gelukkiger/",
-  "beeld": "img/268220.jpg"
  }
 ]
