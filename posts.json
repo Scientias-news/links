@@ -1,5 +1,13 @@
 [
  {
+  "id": "268722",
+  "datum": "2026-12-13T15:11",
+  "titel": "Ook ons brein snakt naar een beetje zon",
+  "rubriek": "Psychologie",
+  "url": "https://scientias.nl/ook-ons-brein-snakt-naar-een-beetje-zon/",
+  "beeld": "img/268722.jpg"
+ },
+ {
   "id": "268698",
   "datum": "2026-12-13T13:11",
   "titel": "Op kerstavond krijgen opvallend veel mensen een hartaanval. Hoe komt dat?",
@@ -470,13 +478,5 @@
   "rubriek": "Psychologie",
   "url": "https://scientias.nl/de-keerzijde-van-jeugdsporten-hoe-ouderlijke-ondersteuning-schadelijk-kan-worden/",
   "beeld": "img/268256.jpg"
- },
- {
-  "id": "268217",
-  "datum": "2026-12-03T13:10",
-  "titel": "Sinterklaas was ooit een Griekse bisschop die in Turkije opgroeide",
-  "rubriek": "Cultuur",
-  "url": "https://scientias.nl/sinterklaas-wie-kent-hem-niet-het-verhaal-achter-de-feestdag/",
-  "beeld": "img/268217.jpg"
  }
 ]
