@@ -1,5 +1,21 @@
 [
  {
+  "id": "268791",
+  "datum": "2026-12-14T13:11",
+  "titel": "Vroege vogels gaan vreemd",
+  "rubriek": "Dieren",
+  "url": "https://scientias.nl/vroege-vogels-gaan-vreemd/",
+  "beeld": "img/268791.jpg"
+ },
+ {
+  "id": "268803",
+  "datum": "2026-12-14T11:55",
+  "titel": "Heeft AI onze encryptie gekraakt? Scientias Podcast 100b",
+  "rubriek": "Podcast",
+  "url": "https://scientias.nl/heeft-ai-onze-encryptie-gekraakt-scientias-podcast-100b/",
+  "beeld": "img/268803.jpg"
+ },
+ {
   "id": "268786",
   "datum": "2026-12-14T11:13",
   "titel": "Kunnen mensen met een visallergie straks toch vis eten?",
@@ -462,21 +478,5 @@
   "rubriek": "Biologie",
   "url": "https://scientias.nl/overtreft-zuurheid-andere-smaken-in-het-brein/",
   "beeld": "img/268164.jpg"
- },
- {
-  "id": "268397",
-  "datum": "2026-12-04T12:06",
-  "titel": "Van Sinterklaas tot donkere materie: 7 wetenschappelijke uitjes voor dit weekend",
-  "rubriek": "Agenda",
-  "url": "https://scientias.nl/wetenschappelijke-uitjes-5-6-december-2026/",
-  "beeld": "img/268397.jpg"
- },
- {
-  "id": "268250",
-  "datum": "2026-12-04T11:12",
-  "titel": "Het vogelei is stevig én breekbaar, en zo lukt dat",
-  "rubriek": "Biologie",
-  "url": "https://scientias.nl/een-sterk-staaltje-natuur-het-vogelei-is-tegelijkertijd-stevig-en-breekbaar/",
-  "beeld": "img/268250.jpg"
  }
 ]
