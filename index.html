@@ -95,6 +95,7 @@
   .meta { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; color: var(--grijs); }
   .meta .pijl { margin-left: auto; color: var(--groen); display: flex; }
   .nieuw { background: var(--groen); color: var(--wit); font-size: 10.5px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; padding: 4px 8px; border-radius: 7px; }
+  .promo { background: #D9A13B; color: #1F1F1F; font-size: 10.5px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; padding: 4px 8px; border-radius: 7px; }
   .lees { margin-top: 8px; font-size: 16px; font-weight: 700; color: var(--groen); }
   .raster { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .leeg { text-align: center; color: var(--grijs); padding: 30px 10px; font-size: 14px; }
@@ -169,7 +170,7 @@
     var nieuw = isNieuw(p.datum);
     return '<a class="' + (groot ? 'uitgelicht' : 'tegel') + '" href="' + esc(link(p.url)) + '" aria-label="' + esc(p.titel) + '">' +
       '<div class="beeld"><img src="' + esc(p.beeld) + '" alt="" loading="' + (groot ? 'eager' : 'lazy') + '"></div>' +
-      '<div class="info"><div class="meta">' + (nieuw && groot ? '<span class="nieuw">Nieuw</span>' : '') +
+      '<div class="info"><div class="meta">' + ((p.rubriek || '').toLowerCase() === 'promo' ? '<span class="promo">Promo</span>' : (nieuw && groot ? '<span class="nieuw">Nieuw</span>' : '')) +
       '<span>' + esc(groot ? wanneer(p.datum) : wanneer(p.datum).replace(/^Vandaag .*/, 'Vandaag')) + '</span><span class="pijl" aria-hidden="true">' +
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>' +
       (groot ? '<div class="lees">Lees het artikel</div>' : '') +
