@@ -1,5 +1,13 @@
 [
  {
+  "id": "268938",
+  "datum": "2026-12-17T19:12",
+  "titel": "Dit zegt je filmsmaak over je persoonlijkheid",
+  "rubriek": "Psychologie",
+  "url": "https://scientias.nl/dit-zegt-je-filmsmaak-over-je-persoonlijkheid/",
+  "beeld": "img/268938.jpg"
+ },
+ {
   "id": "269020",
   "datum": "2026-12-17T17:10",
   "titel": "Bier drinken maakt je mogelijk aantrekkelijker voor muggen",
@@ -470,13 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/kunnen-weggegooide-aardbeienbladeren-zenuwcellen-beschermen-tegen-parkinson/",
   "beeld": "img/268506.jpg"
- },
- {
-  "id": "268469",
-  "datum": "2026-12-07T13:12",
-  "titel": "Google liet AI tienduizenden wiskundige bewijzen nakijken",
-  "rubriek": "Wiskunde",
-  "url": "https://scientias.nl/krankzinnig-google-laat-ai-in-alle-stilte-tienduizenden-wiskundige-bewijzen-controleren/",
-  "beeld": "img/268469.jpg"
  }
 ]
