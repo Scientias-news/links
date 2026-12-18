@@ -1,5 +1,21 @@
 [
  {
+  "id": "269003",
+  "datum": "2026-12-18T17:12",
+  "titel": "Het gepiep van kuikens verraadt iets over hun ontwikkeling in het ei",
+  "rubriek": "Biologie",
+  "url": "https://scientias.nl/zacht-kort-en-vlak-het-gepiep-van-kuikens-verraadt-iets-over-hun-ontwikkeling-in-het-ei/",
+  "beeld": "img/269003.jpg"
+ },
+ {
+  "id": "268973",
+  "datum": "2026-12-18T15:10",
+  "titel": "Deze reddingsrobot is gemaakt van koekjes en gelatine",
+  "rubriek": "Tech",
+  "url": "https://scientias.nl/een-hapje-technologie-deze-reddingsrobot-is-eetbaar/",
+  "beeld": "img/268973.jpg"
+ },
+ {
   "id": "268989",
   "datum": "2026-12-18T13:14",
   "titel": "529 miljoen banen doorgerekend: geen enkele past bij de ster van Bethlehem",
@@ -462,21 +478,5 @@
   "rubriek": "Psychologie",
   "url": "https://scientias.nl/hoe-denken-narcistische-mensen-over-vreemdgaan/",
   "beeld": "img/268517.jpg"
- },
- {
-  "id": "268528",
-  "datum": "2026-12-08T15:12",
-  "titel": "Kunnen we de rand van een zwart gat horen? Waarschijnlijk niet",
-  "rubriek": "Het heelal",
-  "url": "https://scientias.nl/kunnen-we-de-rand-van-een-zwart-gat-horen-studie-haalt-opvallende-claim-onderuit/",
-  "beeld": "img/268528.jpg"
- },
- {
-  "id": "268499",
-  "datum": "2026-12-08T13:11",
-  "titel": "Vrouwen hebben vaker last van lage rugpijn. Ligt dat aan de overgang?",
-  "rubriek": "Gezondheid",
-  "url": "https://scientias.nl/vrouwen-hebben-vaker-last-van-lage-rugpijn-ligt-dat-aan-de-overgang/",
-  "beeld": "img/268499.jpg"
  }
 ]
