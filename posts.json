@@ -1,5 +1,13 @@
 [
  {
+  "id": "269124",
+  "datum": "2026-12-19T19:10",
+  "titel": "Deze ster is 13 miljard jaar oud en zou eigenlijk niet mogen bestaan",
+  "rubriek": "Het heelal",
+  "url": "https://scientias.nl/desi-1917/",
+  "beeld": "img/269124.jpg"
+ },
+ {
   "id": "269115",
   "datum": "2026-12-19T17:10",
   "titel": "Bomen gaan zuiniger met water om, en nu weten we waarom",
@@ -470,13 +478,5 @@
   "rubriek": "Dinosaurussen",
   "url": "https://scientias.nl/de-velociraptor-bestaat-niet-bekende-fossielen-blijken-van-vier-verschillende-soorten-te-komen/",
   "beeld": "img/268624.jpg"
- },
- {
-  "id": "268589",
-  "datum": "2026-12-09T17:12",
-  "titel": "Nieuw vaccin laat oude immuuncellen tijdelijk weer werken als jonge",
-  "rubriek": "Gezondheid",
-  "url": "https://scientias.nl/nieuw-vaccin-laat-oude-immuuncellen-tijdelijk-weer-werken-als-jonge/",
-  "beeld": "img/268589.jpg"
  }
 ]
