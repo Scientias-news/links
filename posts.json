@@ -1,5 +1,21 @@
 [
  {
+  "id": "269205",
+  "datum": "2026-12-23T15:16",
+  "titel": "Herstel van depressie gaat samen met minder chronische ziekten",
+  "rubriek": "Gezondheid",
+  "url": "https://scientias.nl/herstel-van-depressie-gaat-samen-met-minder-kans-op-chronische-aandoeningen/",
+  "beeld": "img/269205.jpg"
+ },
+ {
+  "id": "269188",
+  "datum": "2026-12-23T15:12",
+  "titel": "De naakte molrat beschermt zijn hart met een truc uit de lever",
+  "rubriek": "Dieren",
+  "url": "https://scientias.nl/naakte-molratten-gebruiken-een-bijzonder-mechanisme-uit-de-lever-om-hun-hart-te-beschermen/",
+  "beeld": "img/269188.jpg"
+ },
+ {
   "id": "269290",
   "datum": "2026-12-23T12:11",
   "titel": "Deze triceratops woog mogelijk wel dertien ton",
@@ -462,21 +478,5 @@
   "rubriek": "Weekoverzicht",
   "url": "https://scientias.nl/",
   "beeld": "img/week.jpg"
- },
- {
-  "id": "268759",
-  "datum": "2026-12-13T17:11",
-  "titel": "Teken in de buurt? Witvoetmuizen poetsen elkaar dan twee keer zo vaak",
-  "rubriek": "Dieren",
-  "url": "https://scientias.nl/elkaar-een-handje-helpen-met-schoonmaken-muizen-doen-het-in-de-buurt-van-teken/",
-  "beeld": "img/268759.jpg"
- },
- {
-  "id": "268722",
-  "datum": "2026-12-13T15:11",
-  "titel": "Ook ons brein snakt naar een beetje zon",
-  "rubriek": "Psychologie",
-  "url": "https://scientias.nl/ook-ons-brein-snakt-naar-een-beetje-zon/",
-  "beeld": "img/268722.jpg"
  }
 ]
