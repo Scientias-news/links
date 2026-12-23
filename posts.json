@@ -1,5 +1,13 @@
 [
  {
+  "id": "269285",
+  "datum": "2026-12-23T08:42",
+  "titel": "AI helpt ons op andere gedachten te komen",
+  "rubriek": "Psychologie",
+  "url": "https://scientias.nl/ai-helpt-ons-op-andere-gedachten-te-komen/",
+  "beeld": "img/269285.jpg"
+ },
+ {
   "id": "269162",
   "datum": "2026-12-22T17:23",
   "titel": "Samen eten houdt tieners vaker van de drank, tot ze jou dronken zien",
@@ -470,13 +478,5 @@
   "rubriek": "Geschiedenis",
   "url": "https://scientias.nl/begraven-voor-later-inheemse-volken-in-de-amazone-maakten-eeuwenlang-brood-van-knollen/",
   "beeld": "img/268779.jpg"
- },
- {
-  "id": "268746",
-  "datum": "2026-12-12T17:11",
-  "titel": "Fossiele kaak verraadt: Spinosaurussen beten elkaar in het gezicht",
-  "rubriek": "Dinosaurussen",
-  "url": "https://scientias.nl/fossiele-kaak-onthult-dat-spinosaurussen-elkaar-hevig-te-lijf-gingen/",
-  "beeld": "img/268746.jpg"
  }
 ]
