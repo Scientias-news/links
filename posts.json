@@ -1,5 +1,13 @@
 [
  {
+  "id": "269180",
+  "datum": "2026-12-23T11:12",
+  "titel": "Vogels zo groot als een pauw liepen tussen de dinosaurussen",
+  "rubriek": "Paleontologie",
+  "url": "https://scientias.nl/deze-vogels-werden-zo-groot-als-een-pauw-en-leefden-tussen-de-dinosaurussen/",
+  "beeld": "img/269180.jpg"
+ },
+ {
   "id": "269285",
   "datum": "2026-12-23T08:42",
   "titel": "AI helpt ons op andere gedachten te komen",
@@ -470,13 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/op-kerstavond-krijgen-opvallend-veel-mensen-een-hartaanval-hoe-komt-dat/",
   "beeld": "img/268698.jpg"
- },
- {
-  "id": "268779",
-  "datum": "2026-12-12T19:12",
-  "titel": "Eeuwenoud brood uit de Amazone werd lang aangezien voor een schimmel",
-  "rubriek": "Geschiedenis",
-  "url": "https://scientias.nl/begraven-voor-later-inheemse-volken-in-de-amazone-maakten-eeuwenlang-brood-van-knollen/",
-  "beeld": "img/268779.jpg"
  }
 ]
