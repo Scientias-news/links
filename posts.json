@@ -1,5 +1,13 @@
 [
  {
+  "id": "269279",
+  "datum": "2026-12-23T17:12",
+  "titel": "Niet elke watervlo slaat even snel op de vlucht voor vissen",
+  "rubriek": "Biologie",
+  "url": "https://scientias.nl/watervlooien-schatten-het-risico-om-opgegeten-te-worden-in-en-passen-ook-hun-gedrag-aan/",
+  "beeld": "img/269279.jpg"
+ },
+ {
   "id": "269205",
   "datum": "2026-12-23T15:16",
   "titel": "Herstel van depressie gaat samen met minder chronische ziekten",
@@ -470,13 +478,5 @@
   "rubriek": "Tech",
   "url": "https://scientias.nl/en-luisterend-oor-met-een-houdbaarheidsdatum-chatbot-vraagt-na-vier-weken-veel-minder-door/",
   "beeld": "img/268782.jpg"
- },
- {
-  "id": "week",
-  "datum": "2026-12-13T19:30",
-  "titel": "De week in de wetenschap",
-  "rubriek": "Weekoverzicht",
-  "url": "https://scientias.nl/",
-  "beeld": "img/week.jpg"
  }
 ]
