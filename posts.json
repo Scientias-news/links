@@ -1,5 +1,13 @@
 [
  {
+  "id": "269179",
+  "datum": "2026-12-24T09:12",
+  "titel": "Kijk op kerstavond even omhoog: er verschijnt een supermaan",
+  "rubriek": "Het heelal",
+  "url": "https://scientias.nl/kijk-op-kerstavond-even-omhoog-er-verschijnt-een-supermaan/",
+  "beeld": "img/269179.jpg"
+ },
+ {
   "id": "269305",
   "datum": "2026-12-23T19:13",
   "titel": "Evolutie kiest de weg van de minste weerstand: gist pakt het makkelijkste probleem eerst aan",
@@ -470,13 +478,5 @@
   "rubriek": "Podcast",
   "url": "https://scientias.nl/heeft-ai-onze-encryptie-gekraakt-scientias-podcast-100b/",
   "beeld": "img/268803.jpg"
- },
- {
-  "id": "268786",
-  "datum": "2026-12-14T11:13",
-  "titel": "Kunnen mensen met een visallergie straks toch vis eten?",
-  "rubriek": "Gezondheid",
-  "url": "https://scientias.nl/gekweekte-vis-bevat-tot-9000-keer-minder-van-het-belangrijkste-allergeen/",
-  "beeld": "img/268786.jpg"
  }
 ]
