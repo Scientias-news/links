@@ -1,5 +1,13 @@
 [
  {
+  "id": "269456",
+  "datum": "2026-12-24T11:10",
+  "titel": "AI vervuilt de wetenschap door complete onderzoeken te verzinnen",
+  "rubriek": "Tech",
+  "url": "https://scientias.nl/ai-vervuilt-de-wetenschap-door-complete-onderzoeken-te-verzinnen/",
+  "beeld": "img/269456.jpg"
+ },
+ {
   "id": "269179",
   "datum": "2026-12-24T09:12",
   "titel": "Kijk op kerstavond even omhoog: er verschijnt een supermaan",
@@ -470,13 +478,5 @@
   "rubriek": "Dieren",
   "url": "https://scientias.nl/vroege-vogels-gaan-vreemd/",
   "beeld": "img/268791.jpg"
- },
- {
-  "id": "268803",
-  "datum": "2026-12-14T11:55",
-  "titel": "Heeft AI onze encryptie gekraakt? Scientias Podcast 100b",
-  "rubriek": "Podcast",
-  "url": "https://scientias.nl/heeft-ai-onze-encryptie-gekraakt-scientias-podcast-100b/",
-  "beeld": "img/268803.jpg"
  }
 ]
