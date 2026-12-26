@@ -1,5 +1,13 @@
 [
  {
+  "id": "269445",
+  "datum": "2026-12-26T15:11",
+  "titel": "Een sneeuwkristal verbergt meer dan je aan de buitenkant ziet",
+  "rubriek": "Onze planeet",
+  "url": "https://scientias.nl/hoe-ontstaat-de-bijzondere-vorm-van-een-sneeuwkristal-deze-nieuwe-microscoop-biedt-inzicht/",
+  "beeld": "img/269445.jpg"
+ },
+ {
   "id": "269275",
   "datum": "2026-12-26T13:14",
   "titel": "Waar de mens komt, gaan wilde dieren zich anders gedragen",
@@ -470,13 +478,5 @@
   "rubriek": "Psychologie",
   "url": "https://scientias.nl/wat-valt-onder-uitsluiting-op-werk-de-ene-werknemer-denkt-er-anders-over-dan-de-andere/",
   "beeld": "img/268927.jpg"
- },
- {
-  "id": "268852",
-  "datum": "2026-12-16T17:15",
-  "titel": "Astronomen vinden gaswolk met 11.000 keer minder koolstof dan de zon",
-  "rubriek": "Het heelal",
-  "url": "https://scientias.nl/astronomen-vinden-een-bijna-onaangeroerd-stukje-van-het-vroege-heelal/",
-  "beeld": "img/268852.jpg"
  }
 ]
