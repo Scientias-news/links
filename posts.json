@@ -1,5 +1,13 @@
 [
  {
+  "id": "269396",
+  "datum": "2026-12-26T08:41",
+  "titel": "Hoe klinkt een gelukkig dier?",
+  "rubriek": "Dieren",
+  "url": "https://scientias.nl/hoe-klinkt-een-gelukkig-dier/",
+  "beeld": "img/269396.jpg"
+ },
+ {
   "id": "269482",
   "datum": "2026-12-25T19:11",
   "titel": "Hersenschors van muizen kan verrassend snel leren",
@@ -470,13 +478,5 @@
   "rubriek": "Duurzaamheid",
   "url": "https://scientias.nl/oliecrisis-geeft-elektrische-auto-een-duw-in-de-rug-maar-niet-elk-land-profiteert/",
   "beeld": "img/268864.jpg"
- },
- {
-  "id": "268932",
-  "datum": "2026-12-16T11:10",
-  "titel": "Minder goudmakreel bij Hawaï: zwemt de vis het warme water achterna?",
-  "rubriek": "Dieren",
-  "url": "https://scientias.nl/minder-beet-bij-hawai-verhuist-de-goudmakreel-met-het-warme-water-mee-naar-het-noorden/",
-  "beeld": "img/268932.jpg"
  }
 ]
