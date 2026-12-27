@@ -1,5 +1,13 @@
 [
  {
+  "id": "269532",
+  "datum": "2026-12-27T21:10",
+  "titel": "Webb kijkt dwars door het stof van NGC 602 heen",
+  "rubriek": "Het heelal",
+  "url": "https://scientias.nl/verborgen-babysterren-in-ngc-602-webb-laat-zien-wat-optisch-licht-verbergt/",
+  "beeld": "img/269532.jpg"
+ },
+ {
   "id": "week",
   "datum": "2026-12-27T19:30",
   "titel": "De week in de wetenschap",
@@ -470,13 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/last-van-muggen-tijdens-het-festivalseizoen-deze-activiteiten-maken-je-wellicht-aantrekkelijker-voor-hen/",
   "beeld": "img/269020.jpg"
- },
- {
-  "id": "269022",
-  "datum": "2026-12-17T15:12",
-  "titel": "Aardbeving tilde twee eilanden meters op. De zee wist veel sporen alweer uit",
-  "rubriek": "Aarde",
-  "url": "https://scientias.nl/uitgewist-door-de-golven-hoe-twee-chileense-eilanden-de-aardbeving-van-1960-vergeten/",
-  "beeld": "img/269022.jpg"
  }
 ]
