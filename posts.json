@@ -1,5 +1,13 @@
 [
  {
+  "id": "269400",
+  "datum": "2026-12-28T11:12",
+  "titel": "AI bedacht een wiskundige theorie met deels Nederlandse wortels",
+  "rubriek": "Tech",
+  "url": "https://scientias.nl/ai-wiskunde-nederland-amsterdam-kunstmatige-intelligentie/",
+  "beeld": "img/269400.jpg"
+ },
+ {
   "id": "269489",
   "datum": "2026-12-28T08:41",
   "titel": "Zit in wilde cacaobomen de redding van je chocoladereep?",
@@ -470,13 +478,5 @@
   "rubriek": "Dieren",
   "url": "https://scientias.nl/blinde-molratten-communiceren-met-kopstoten-door-de-grond/",
   "beeld": "img/268926.jpg"
- },
- {
-  "id": "268938",
-  "datum": "2026-12-17T19:12",
-  "titel": "Dit zegt je filmsmaak over je persoonlijkheid",
-  "rubriek": "Psychologie",
-  "url": "https://scientias.nl/dit-zegt-je-filmsmaak-over-je-persoonlijkheid/",
-  "beeld": "img/268938.jpg"
  }
 ]
