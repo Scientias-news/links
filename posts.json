@@ -1,5 +1,13 @@
 [
  {
+  "id": "269583",
+  "datum": "2026-12-29T19:11",
+  "titel": "Dit doet een halfuur stevig wandelen met moedermelk",
+  "rubriek": "Gezondheid",
+  "url": "https://scientias.nl/dit-doet-een-halfuur-stevig-wandelen-met-moedermelk/",
+  "beeld": "img/269583.jpg"
+ },
+ {
   "id": "269416",
   "datum": "2026-12-29T17:15",
   "titel": "Bloedstamcellen vóór de geboorte: een mogelijke aanwijzing voor kinderleukemie",
@@ -470,13 +478,5 @@
   "rubriek": "Klimaat",
   "url": "https://scientias.nl/nu-weten-we-waarom-bomen-gaan-zuiniger-met-water-om-vooral-doordat-ze-meer-co2-opnemen/",
   "beeld": "img/269115.jpg"
- },
- {
-  "id": "269069",
-  "datum": "2026-12-19T15:10",
-  "titel": "De gevlekte lantaarnvlieg katapulteert zijn plas van zich af",
-  "rubriek": "Dieren",
-  "url": "https://scientias.nl/de-plassende-gevlekte-lantaarnvlieg-heeft-een-verrassend-trucje/",
-  "beeld": "img/269069.jpg"
  }
 ]
