@@ -1,5 +1,13 @@
 [
  {
+  "id": "269572",
+  "datum": "2026-12-29T08:41",
+  "titel": "Zombiemier zit na tien maanden soms nog steeds vast",
+  "rubriek": "Dieren",
+  "url": "https://scientias.nl/de-doodsgreep-van-de-zombiemier-na-tien-maanden-zit-het-dier-soms-nog-steeds-vast/",
+  "beeld": "img/269572.jpg"
+ },
+ {
   "id": "269596",
   "datum": "2026-12-28T20:42",
   "titel": "Starship ving zichzelf op. Het ISS nog niet.",
@@ -470,13 +478,5 @@
   "rubriek": "Biologie",
   "url": "https://scientias.nl/zacht-kort-en-vlak-het-gepiep-van-kuikens-verraadt-iets-over-hun-ontwikkeling-in-het-ei/",
   "beeld": "img/269003.jpg"
- },
- {
-  "id": "268973",
-  "datum": "2026-12-18T15:10",
-  "titel": "Deze reddingsrobot is gemaakt van koekjes en gelatine",
-  "rubriek": "Tech",
-  "url": "https://scientias.nl/een-hapje-technologie-deze-reddingsrobot-is-eetbaar/",
-  "beeld": "img/268973.jpg"
  }
 ]
