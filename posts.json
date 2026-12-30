@@ -1,5 +1,13 @@
 [
  {
+  "id": "269647",
+  "datum": "2026-12-30T15:10",
+  "titel": "Taxi spelen in een MRI-scanner: zo vinden je hersenen de weg",
+  "rubriek": "Biologie",
+  "url": "https://scientias.nl/onderzoeker-bouwt-complete-gamestad-om-te-zien-hoe-onze-hersenen-de-weg-vinden/",
+  "beeld": "img/269647.jpg"
+ },
+ {
   "id": "269521",
   "datum": "2026-12-30T11:17",
   "titel": "Gemiddeld ging er elke 28 uur een raket de lucht in",
@@ -470,13 +478,5 @@
   "rubriek": "Biologie",
   "url": "https://scientias.nl/lichtgevend-hout-schimmel-donker/",
   "beeld": "img/268956.jpg"
- },
- {
-  "id": "268870",
-  "datum": "2026-12-20T09:12",
-  "titel": "Na een sterke El Niño kan een sterke La Niña volgen",
-  "rubriek": "Klimaat",
-  "url": "https://scientias.nl/klimaatfysicus-rene-van-westen-over-el-nino-het-duwt-als-het-ware-de-slinger/",
-  "beeld": "img/268870.jpg"
  }
 ]
