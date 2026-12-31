@@ -1,5 +1,21 @@
 [
  {
+  "id": "269773",
+  "datum": "2026-12-31T13:35",
+  "titel": "Dit vruchteiwit is per molecuul 100.000 keer zoeter dan suiker",
+  "rubriek": "Biologie",
+  "url": "https://scientias.nl/zoeter-dan-zoet-dit-vruchteiwit-is-per-molecuul-100-000-keer-zoeter-dan-suiker/",
+  "beeld": "img/269773.jpg"
+ },
+ {
+  "id": "269636",
+  "datum": "2026-12-31T13:11",
+  "titel": "In de baarmoeder is het waarschijnlijk niet helemaal donker",
+  "rubriek": "Biologie",
+  "url": "https://scientias.nl/de-baarmoeder-is-waarschijnlijk-niet-donker-denken-wetenschappers/",
+  "beeld": "img/269636.jpg"
+ },
+ {
   "id": "269750",
   "datum": "2026-12-31T12:11",
   "titel": "Jullie stemmen zijn geteld: dit is de mooiste ruimtefoto van 2026",
@@ -462,21 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/wereldorgasmedag-is-niet-voor-iedereen-een-feest-wat-als-seks-pijn-doet/",
   "beeld": "img/269149.jpg"
- },
- {
-  "id": "269142",
-  "datum": "2026-12-21T11:15",
-  "titel": "Ruzie tussen broers en zussen hangt samen met iets meer agressie",
-  "rubriek": "Psychologie",
-  "url": "https://scientias.nl/geen-onschuldig-gekibbel-ruzie-thuis-hangt-samen-met-iets-meer-agressie/",
-  "beeld": "img/269142.jpg"
- },
- {
-  "id": "269158",
-  "datum": "2026-12-21T11:10",
-  "titel": "Extreem veel sporten lijkt je juist ouder te maken",
-  "rubriek": "Gezondheid",
-  "url": "https://scientias.nl/kun-je-jezelf-oud-sporten/",
-  "beeld": "img/269158.jpg"
  }
 ]
