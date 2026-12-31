@@ -1,5 +1,13 @@
 [
  {
+  "id": "269750",
+  "datum": "2026-12-31T12:11",
+  "titel": "Jullie stemmen zijn geteld: dit is de mooiste ruimtefoto van 2026",
+  "rubriek": "Het heelal",
+  "url": "https://scientias.nl/ruimtefoto-jaar-2026/",
+  "beeld": "img/269750.jpg"
+ },
+ {
   "id": "269362",
   "datum": "2026-12-31T11:13",
   "titel": "Vuurwerkverbod: krijgen vogels nu eindelijk rust?",
@@ -470,13 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/kun-je-jezelf-oud-sporten/",
   "beeld": "img/269158.jpg"
- },
- {
-  "id": "269120",
-  "datum": "2026-12-21T08:42",
-  "titel": "Groen vinden we mooier, en daardoor krijgen bossen mogelijk te veel aandacht",
-  "rubriek": "Biologie",
-  "url": "https://scientias.nl/bomen-boven-alles-hoe-onze-liefde-voor-groen-de-natuur-kan-benadelen/",
-  "beeld": "img/269120.jpg"
  }
 ]
