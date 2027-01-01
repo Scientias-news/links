@@ -1,5 +1,13 @@
 [
  {
+  "id": "269385",
+  "datum": "2027-01-01T11:22",
+  "titel": "Helpt water tegen een kater? Waarschijnlijk weinig",
+  "rubriek": "Gezondheid",
+  "url": "https://scientias.nl/waarom-water-drinken-je-kater-niet-gaat-tegenhouden/",
+  "beeld": "img/269385.jpg"
+ },
+ {
   "id": "269672",
   "datum": "2027-01-01T08:40",
   "titel": "Insecten eten? Liever als je ze niet ziet",
@@ -470,13 +478,5 @@
   "rubriek": "Duurzaamheid",
   "url": "https://scientias.nl/de-productie-van-kunstmest-kost-enorm-veel-energie-deze-ontdekking-kan-helpen/",
   "beeld": "img/269153.jpg"
- },
- {
-  "id": "269163",
-  "datum": "2026-12-22T11:10",
-  "titel": "Waarom we zo moeilijk van ons ongelijk te overtuigen zijn",
-  "rubriek": "Psychologie",
-  "url": "https://scientias.nl/waarom-we-zo-moeilijk-van-ons-ongelijk-te-overtuigen-zijn/",
-  "beeld": "img/269163.jpg"
  }
 ]
