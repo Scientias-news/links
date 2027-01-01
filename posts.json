@@ -1,5 +1,13 @@
 [
  {
+  "id": "269721",
+  "datum": "2027-01-01T15:11",
+  "titel": "Vogelgriep trekt mee: model wijst per maand de risicogebieden aan",
+  "rubriek": "Dieren",
+  "url": "https://scientias.nl/waar-de-ganzen-gaan-gaat-de-griep-model-voorspelt-per-maand-waar-de-vogelgriep-toeslaat/",
+  "beeld": "img/269721.jpg"
+ },
+ {
   "id": "269712",
   "datum": "2027-01-01T13:10",
   "titel": "Is depressie een ziekte van het hele lichaam?",
@@ -470,13 +478,5 @@
   "rubriek": "Gezondheid",
   "url": "https://scientias.nl/darmkanker-bij-jonge-mensen-let-op-deze-signalen/",
   "beeld": "img/269332.jpg"
- },
- {
-  "id": "269166",
-  "datum": "2026-12-22T15:11",
-  "titel": "Trekmieren ontsmetten de wonden van hun gewonde nestgenoten",
-  "rubriek": "Dieren",
-  "url": "https://scientias.nl/een-pleister-op-de-wond-trekmieren-behandelen-gewonden-met-een-ontsmettend-middel-uit-hun-eigen-klier/",
-  "beeld": "img/269166.jpg"
  }
 ]
