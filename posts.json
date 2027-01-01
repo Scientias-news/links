@@ -1,5 +1,13 @@
 [
  {
+  "id": "269777",
+  "datum": "2027-01-01T01:11",
+  "titel": "2027 begint met een blauwe knikker: de mooiste foto's van de aarde vanuit de ruimte",
+  "rubriek": "Het heelal",
+  "url": "https://scientias.nl/2027-earth-rises/",
+  "beeld": "img/269777.jpg"
+ },
+ {
   "id": "269698",
   "datum": "2026-12-31T17:11",
   "titel": "Stel dat er leven is op Mars: hoe ziet dat er dan uit?",
@@ -470,13 +478,5 @@
   "rubriek": "Psychologie",
   "url": "https://scientias.nl/kerst-komt-vooral-op-het-bordje-van-moeders-terecht/",
   "beeld": "img/268763.jpg"
- },
- {
-  "id": "269229",
-  "datum": "2026-12-21T19:04",
-  "titel": "Nieuwe kans voor Starliner en een supermaan op kerstavond",
-  "rubriek": "Het heelal",
-  "url": "https://scientias.nl/ruimtevaartupdate-21-12-2026/",
-  "beeld": "img/269229.jpg"
  }
 ]
