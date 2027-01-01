@@ -1,5 +1,13 @@
 [
  {
+  "id": "269672",
+  "datum": "2027-01-01T08:40",
+  "titel": "Insecten eten? Liever als je ze niet ziet",
+  "rubriek": "Voeding",
+  "url": "https://scientias.nl/niet-alleen-wat-je-eet-maar-ook-hoe-zo-worden-insecten-smakelijker/",
+  "beeld": "img/269672.jpg"
+ },
+ {
   "id": "269777",
   "datum": "2027-01-01T01:11",
   "titel": "2027 begint met een blauwe knikker: de mooiste foto's van de aarde vanuit de ruimte",
@@ -470,13 +478,5 @@
   "rubriek": "Psychologie",
   "url": "https://scientias.nl/waarom-we-zo-moeilijk-van-ons-ongelijk-te-overtuigen-zijn/",
   "beeld": "img/269163.jpg"
- },
- {
-  "id": "268763",
-  "datum": "2026-12-22T08:40",
-  "titel": "Kerst komt vooral op het bordje van moeders terecht",
-  "rubriek": "Psychologie",
-  "url": "https://scientias.nl/kerst-komt-vooral-op-het-bordje-van-moeders-terecht/",
-  "beeld": "img/268763.jpg"
  }
 ]
