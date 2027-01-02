@@ -1,5 +1,13 @@
 [
  {
+  "id": "269725",
+  "datum": "2027-01-02T13:11",
+  "titel": "Eenzaamheid onder ouderen blijkt geen typisch modern probleem",
+  "rubriek": "Psychologie",
+  "url": "https://scientias.nl/eenzaamheid-onder-ouderen-blijkt-geen-typisch-modern-probleem/",
+  "beeld": "img/269725.jpg"
+ },
+ {
   "id": "269527",
   "datum": "2027-01-02T11:13",
   "titel": "28 doorbraken van 2026 waarin AI een hoofdrol speelde",
@@ -470,13 +478,5 @@
   "rubriek": "Dinosaurussen",
   "url": "https://scientias.nl/op-de-weegschaal-met-willard-hoe-zwaar-kon-een-triceratops-eigenlijk-worden/",
   "beeld": "img/269290.jpg"
- },
- {
-  "id": "269180",
-  "datum": "2026-12-23T11:12",
-  "titel": "Vogels zo groot als een pauw liepen tussen de dinosaurussen",
-  "rubriek": "Paleontologie",
-  "url": "https://scientias.nl/deze-vogels-werden-zo-groot-als-een-pauw-en-leefden-tussen-de-dinosaurussen/",
-  "beeld": "img/269180.jpg"
  }
 ]
