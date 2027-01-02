@@ -1,5 +1,13 @@
 [
  {
+  "id": "269527",
+  "datum": "2027-01-02T11:13",
+  "titel": "28 doorbraken van 2026 waarin AI een hoofdrol speelde",
+  "rubriek": "Tech",
+  "url": "https://scientias.nl/28-doorbraken-van-2026-waarin-ai-een-hoofdrol-speelde/",
+  "beeld": "img/269527.jpg"
+ },
+ {
   "id": "269563",
   "datum": "2027-01-02T09:11",
   "titel": "Nierstenen en verkalkte hartkleppen hebben verrassend veel gemeen",
@@ -470,13 +478,5 @@
   "rubriek": "Paleontologie",
   "url": "https://scientias.nl/deze-vogels-werden-zo-groot-als-een-pauw-en-leefden-tussen-de-dinosaurussen/",
   "beeld": "img/269180.jpg"
- },
- {
-  "id": "269285",
-  "datum": "2026-12-23T08:42",
-  "titel": "AI helpt ons op andere gedachten te komen",
-  "rubriek": "Psychologie",
-  "url": "https://scientias.nl/ai-helpt-ons-op-andere-gedachten-te-komen/",
-  "beeld": "img/269285.jpg"
  }
 ]
